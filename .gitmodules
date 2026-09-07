@@ -1,0 +1,3 @@
+[submodule "references/MIT-Efficient-AI"]
+	path = references/MIT-Efficient-AI
+	url = https://github.com/erectbranch/MIT-Efficient-AI.git
