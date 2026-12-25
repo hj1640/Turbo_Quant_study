@@ -1,0 +1,4 @@
+Qwen2.5-1.5B-Instruct  FP16              9.833
+Qwen2.5-1.5B-Instruct  K4 전체            9257.604
+Qwen2.5-1.5B-Instruct  K4 레이어0만 제외    10.260
+Qwen2.5-1.5B-Instruct  K4 레이어0만        7120.029
