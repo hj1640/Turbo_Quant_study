@@ -1,0 +1,11 @@
+model,K,V,ppl,ppl_err
+Qwen2.5-1.5B-Instruct,f16,f16,9.0595,0.13208
+Qwen2.5-1.5B-Instruct,q4_0,q4_0,2539.6976,48.72337
+Qwen2.5-1.5B-Instruct,q8_0,q4_0,9.1329,0.13307
+Qwen2.5-1.5B-Instruct,q8_0,turbo3,9.2613,0.13438
+Qwen2.5-1.5B-Instruct,q8_0,turbo4,9.1370,0.13310
+Qwen2.5-1.5B-Instruct,turbo4,turbo4,4811.5569,121.63318
+Llama-3.2-1B-Instruct,f16,f16,12.4603,0.19378
+Llama-3.2-1B-Instruct,q4_0,q4_0,13.7362,0.21340
+Llama-3.2-1B-Instruct,q8_0,turbo4,12.5504,0.19499
+Llama-3.2-1B-Instruct,turbo4,turbo4,13.1506,0.20401
