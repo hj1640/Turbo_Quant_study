@@ -46,7 +46,7 @@ Q_mse shrinks inner products (slope 0.63 at b = 1, close to 2/π), while Q_prod 
 - Share of the shared (mean) key component, layer 0 vs. other layers: Qwen2.5-1.5B 0.999 vs 0.494, Qwen2.5-7B 0.996 vs 0.498, Llama-3.1-8B 0.458 vs 0.495.
 - Layer-0 ablation on Qwen2.5-1.5B (K only, 4-bit): all layers 9,257.6, all except layer 0 10.260, layer 0 only 7,120.0.
   Layer 0 alone is enough to cause the collapse, and skipping it alone restores the model.
-  These values come from the logged run in `notebooks/results/layer0_test.txt`; the re-entered notebook cell has not been re-run yet.
+  Saved output in `02_kv_cache_ppl.ipynb` (A3); the original 2026-11-23 run log is in `notebooks/results/layer0_test.txt`.
 - Subtracting the per-head key mean before quantization does not change attention (q·μ is the same constant for every key) and removes the collapse.
   The mean here is taken over the whole window, which is an oracle setting.
 
